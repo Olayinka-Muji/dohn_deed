@@ -149,14 +149,7 @@ export default function CorpusCallosumDivider() {
                 <SmartImage file={work.file} title={work.title} palette={cluster.palette} />
                 <span className="gcard__meta">
                   <span className="gcard__title">{work.title}</span>
-                  <span className="gcard__hex mono">
-                    {cluster.palette.map((p) => (
-                      <span key={p}>
-                        <i style={{ background: p }} />
-                        {p}
-                      </span>
-                    ))}
-                  </span>
+                  <span className="gcard__tag mono">{cluster.short.toUpperCase()}</span>
                 </span>
               </button>
             ))}
